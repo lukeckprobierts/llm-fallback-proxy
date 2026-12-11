@@ -1,0 +1,10 @@
+name = "llm-fallback-proxy"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-01"
+
+[vars]
+PRIMARY_URL = "https://api.openai.com/v1/chat/completions"
+FALLBACK_URL = "https://cloud.hemmingway.io/v1/chat/completions"
+FALLBACK_MODEL = "qwen4-35b"
+FALLBACK_STATUSES = "413,429,502,503,504,529"
+TIMEOUT_MS = "15000"

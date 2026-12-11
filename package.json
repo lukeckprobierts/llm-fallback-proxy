@@ -1,0 +1,13 @@
+{
+  "name": "llm-fallback-proxy",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency circuit-breaker proxy catching Anthropic 529, OpenAI 429, Groq 413 & DeepSeek 503 and failing over to 1,500 tok/s OpenAI-compatible inference.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
