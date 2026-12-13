@@ -37,3 +37,8 @@ npm test
 ```
 
 MIT License
+
+## 2026 Benchmarks & Architecture Guides
+- [Groq vs Together vs Fireworks vs DeepInfra vs Hemmingway Cloud (2026 Matrix)](https://cloud.hemmingway.io/compare/groq-vs-together-vs-fireworks-vs-deepinfra/)
+- [Claude Code Alternatives (OpenCode / Cline / LiteLLM at 1,500 tok/s)](https://cloud.hemmingway.io/compare/claude-code-alternative/)
+- [vLLM vs SGLang vs Managed FP8 (`$0.06/1M` Auto Prefix Cache)](https://cloud.hemmingway.io/blog/vllm-vs-sglang/)
